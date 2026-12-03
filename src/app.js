@@ -16,7 +16,7 @@ if (process.env.TRUST_PROXY === 'true') {
 }
 
 // Configure CORS from environment variable (supports comma-separated origins)
-const allowedOrigins = (process.env.CORS_ORIGIN || 'http://localhost:3000')
+const allowedOrigins = (process.env.CORS_ORIGIN || 'https://devtoolkit-nu.vercel.app/')
   .split(',')
   .map((origin) => origin.trim())
   .filter(Boolean);
