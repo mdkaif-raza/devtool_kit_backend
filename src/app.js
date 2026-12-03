@@ -18,7 +18,7 @@ if (process.env.TRUST_PROXY === 'true') {
 // Configure CORS from environment variable (supports comma-separated origins)
 const allowedOrigins = (process.env.CORS_ORIGIN || 'https://devtoolkit-nu.vercel.app')
   .split(',')
-  .map((origin) => origin.trim())
+  .map((origin) => origin.trim().replace(/\/+$/, ''))
   .filter(Boolean);
 
 app.use(
